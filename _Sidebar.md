@@ -4,4 +4,4 @@
 
 **Getting started**
 
-* [Beaglebone Black hardware] 
+* [Beaglebone Black hardware](https://github.com/cactiCode/NTNU-Biped-Robot/wiki/Beaglebone-Black-Hardware)
