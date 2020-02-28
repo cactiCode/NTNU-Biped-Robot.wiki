@@ -1,1 +1,1 @@
-Welcome to the NTNU-Biped-Robot wiki!
+## Welcome to the NTNU-Biped-Robot wiki!
