@@ -7,6 +7,7 @@ When starting with Beaglebone note that it is a computer in practice, that in te
 Programming in Beaglebone is can be done both by a Linux terminal and by a Cloud9 IDE. The Cloud9 integrated development environment (IDE) is an impressive web based coding platform that supports many different programming languages, including JavaScript, C++, Python etc.
 
 ![Web](https://user-images.githubusercontent.com/61237428/75671912-ed4bef00-5c7f-11ea-8f5f-3fc842485720.jpg)
+*caption*
 
 Important to note is that programming using Cloud9 is done via website. Very useful thing about it is the fact that it runs on Beaglebone. That would in tern mean that this website which is present on figure runs on Beaglebone itself, not on world wide web. 
 
