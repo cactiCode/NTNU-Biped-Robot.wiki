@@ -7,5 +7,5 @@ One feature of Beaglebone Black platform is the possibility of extension by addi
 
 ![BBB_hardware](https://user-images.githubusercontent.com/61237428/75670113-77925400-5c7c-11ea-80c1-295402a6c540.jpg)
 
-* # Processor
+* ## Processor
 Beaglebone Black utilises Texas Instruments Sitra AM335x 1GHz processor incorporated with DDR 512 Mb memory. Earlier we mentioned that Beaglebone can be compared with usual desktop computer. Everyday desktop computers are much more powerful than Beagle board, with that said power of the processor found on the board cannot be ruled out, since it has ability to run up to 1GHz in speed, thus performing 2 billion calculations and instructions. This component alone is reason why Beaglebone is so popular in use on robots and other high level engineering projects. 
