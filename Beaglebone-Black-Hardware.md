@@ -9,3 +9,6 @@ One feature of Beaglebone Black platform is the possibility of extension by addi
 
 * ## Processor
 Beaglebone Black utilises Texas Instruments Sitra AM335x 1GHz processor incorporated with DDR 512 Mb memory. Earlier we mentioned that Beaglebone can be compared with usual desktop computer. Everyday desktop computers are much more powerful than Beagle board, with that said power of the processor found on the board cannot be ruled out, since it has ability to run up to 1GHz in speed, thus performing 2 billion calculations and instructions. This component alone is reason why Beaglebone is so popular in use on robots and other high level engineering projects. 
+
+* ## General-Purpose Input/Outputs
+Beaglebone platform is often compared to other single-board Linux operated computers like Raspberry Pi. Area in which Beaglebone platform excels over others is in its I/O pinouts. General purpose pinouts give it an ability to have both analog and digital inputs and outputs, something that is not present on all single-board computers. 
