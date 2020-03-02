@@ -12,3 +12,7 @@ Beaglebone Black utilises Texas Instruments Sitra AM335x 1GHz processor incorpor
 
 * ## General-Purpose Input/Outputs
 Beaglebone platform is often compared to other single-board Linux operated computers like Raspberry Pi. Area in which Beaglebone platform excels over others is in its I/O pinouts. General purpose pinouts give it an ability to have both analog and digital inputs and outputs, something that is not present on all single-board computers. 
+
+![BBB_pinout](https://user-images.githubusercontent.com/61237428/75671322-c7721a80-5c7e-11ea-9948-a1159110a81f.jpg)
+
+Pinouts are making it possible for Beaglebone to connect itself to other passive components. On the figure colored scheme is present where all pinouts are displayed graphically. By using coloring it is easier to notice which pinout serves which purpose. Note that most of these are multiplexed, meaning they have more functions than that shown on the figure. Before connecting passive components like LEDs and others it must be noted that _Analog out_ pinouts give out voltage from  0 - 1,8V or from  0 - 3,3V depending on which pin we use. As a security precaution a circuit is provided to ensure that you do not draw current from the reference supply, which would mean that its voltage value could no longer be guaranteed.
