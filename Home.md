@@ -1,1 +1,1 @@
-## Welcome to the NTNU-Biped-Robot wiki!
+Welcome to the NTNU-Biped-Robot wiki! This wiki is the main source of documentation for developers working with or contributing to the Biped-Robot project at NTNU. On this particular page you can find detailed information regarding Beaglebone Black, its specifications and hardware. 
