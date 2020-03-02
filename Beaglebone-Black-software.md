@@ -9,7 +9,7 @@ Programming in Beaglebone is can be done both by a Linux terminal and by a Cloud
 ![Web](https://user-images.githubusercontent.com/61237428/75671912-ed4bef00-5c7f-11ea-8f5f-3fc842485720.jpg)
 *Figure 3:  Demonstration of Cloud9 IDE*
 
-Important to note is that programming using Cloud9 is done via website. Very useful thing about it is the fact that it runs on Beaglebone. That would in tern mean that this website which is present on figure runs on Beaglebone itself, not on world wide web. 
+Important to note is that programming using Cloud9 is done via website. Very useful thing about it is the fact that it runs on Beaglebone. That would in tern mean that this website which is present on figure 3 runs on Beaglebone itself, not on world wide web. 
 
 * ## Practical programming
 
