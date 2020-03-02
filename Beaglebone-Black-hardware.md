@@ -6,6 +6,7 @@ One feature of Beaglebone Black platform is the possibility of extension by addi
 
 
 ![BBB_hardware](https://user-images.githubusercontent.com/61237428/75670113-77925400-5c7c-11ea-80c1-295402a6c540.jpg)
+
 *Figure 1:  Top and bottom view of Beaglebone Black*
 
 * ## Processor
