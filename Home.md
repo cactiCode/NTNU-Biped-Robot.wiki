@@ -1,7 +1,7 @@
-* # Introduction
+# Introduction
 Welcome to the NTNU-Biped-Robot wiki! This wiki is the main source of documentation for developers working with or contributing to the Biped-Robot project at NTNU. On this particular page you can find detailed information regarding Beaglebone Black, its specifications and hardware. Our goal is to create a page which contains information relevant for the project. Information presented will be of great help to all participants contributing to the work on Biped-Robot, regardless of the difficulty lever one decides to embark on. This page's content is selectively chosen from thousands of pages of information regarding Beaglebone Black, in order to make most important aspects of it easily reachable and much quicker to find.   ![BBB1](https://user-images.githubusercontent.com/61237428/75667680-5a5b8680-5c78-11ea-80b3-c2144953350c.jpg)
 
-* # What is Beaglebone Black?
+# What is Beaglebone Black?
 
 Beaglebone Black is low cost open source development platform for hobbyists. In simple term it can be said that it is a small board integrated computer used for educational purposes around the world. Created by an engineers at Texas instruments its main purpose is to teach individuals in open source software and hardware capabilities. With its small size, computing strength and the fact that it is and open source, it can be noted that Beaglebone Black is the best platform one can use in order to try themselves out on serious programming projects and tasks.
 
