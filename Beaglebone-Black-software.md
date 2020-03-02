@@ -4,4 +4,4 @@ Beagle board utilizes Linux operating system. Currently there are many distribut
 
 When starting with Beaglebone note that it is a computer in practice, that in tern means certain drivers must be installed. Procedure is very much the same as with regular desktop. As mentioned earlier Beagle board is widely supported online, which means that all instructions can be found on internet or official website. 
 
-Programming in Beaglebone is can be done both by a Linux terminal and by a Cloud9 IDE. The Cloud9 integrated development environment (IDE) is an impressive web based coding platform that supports many different programming languages, including JavaScript,C++, Python etc.
+Programming in Beaglebone is can be done both by a Linux terminal and by a Cloud9 IDE. The Cloud9 integrated development environment (IDE) is an impressive web based coding platform that supports many different programming languages, including JavaScript, C++, Python etc.
