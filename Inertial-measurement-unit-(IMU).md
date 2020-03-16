@@ -4,3 +4,4 @@ An **Inertial measurement unit (IMU)** is an electronic device which measures an
 
 ![IMU](https://user-images.githubusercontent.com/61237428/76757114-51de7200-6787-11ea-95de-5191679de080.jpg)
 
+## IMU Breakout - LSM9DS1
