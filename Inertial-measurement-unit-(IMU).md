@@ -8,4 +8,7 @@ An **Inertial measurement unit (IMU)** is an electronic device which measures an
 
 ## IMU Breakout - LSM9DS1
 
-IMU that group E2023 used on their bachelor thesis is LSM9DS1 Sparkfun IMU. It is a versatile, motion-sensing system in a chip. It houses a 3-axis accelerometer, 3-axis gyroscope, and 3-axis magnetometer which combines in nine degrees of freedom (9DOF). 16-bit data output is available via I2C and SPI communication protocols. Also included is the temperature sensor which is embedded in the chip. From this one can conclude that LSM9DS1 is perfectly suitable instrument for measuring movement for robots and drones, since it has instruments perfect for that task. 
+IMU that group E2023 used on their bachelor thesis is LSM9DS1 Sparkfun IMU. It is a versatile, motion-sensing system in a chip. It houses a 3-axis accelerometer, 3-axis gyroscope, and 3-axis magnetometer which combines in nine degrees of freedom (9DOF). 16-bit data output is available via I2C and SPI communication protocols. Also included is the temperature sensor which is embedded in the chip. From this one can conclude that LSM9DS1 is perfectly suitable instrument for measuring movement for robots and drones, since it has instruments perfect for that task. It is possible to both write and read from this IMU, on how it can be done one can visit official net site of [SparkFun](https://www.sparkfun.com/products/13284) and find an example of Arduino code.
+
+* ## Pin description
+
