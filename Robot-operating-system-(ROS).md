@@ -2,3 +2,9 @@
 
 **Robot operating system** simply known as **ROS** is an open source-codebase-meta-operative system which is widely used in industry today. It is a collection of different tools and libraries one can use in order to create complex robot movement and behaviour across wide variety of platforms. One of the main purposes of robot operating system is to allow us to simply communicate in between many different interfaces. ROS was built by a team of engineers in order to encourage software development for use on robots. As a result ROS is used in many applications that include complex robot behaviour which would not otherwise be possible to achieve.
 ![ROS-Development-BlogPost-01-ARTC+Update](https://user-images.githubusercontent.com/61237428/77418461-34cd2300-6dc7-11ea-9e00-4bcaa53406d3.png)
+
+## Functionality
+
+System is built in such way that all communication happens through master which is the system core tasked with running and logging commands. Big advantage with this method is that it brings simplicity in the code structure plus it makes it easy to troubleshoot. A specific programming language does not exist, which in tern means that ROS is neutral when it comes to language choice. ROS can read four different programming languages. Those are C++, Python, Octave and LISP. Reason why it is said that ROS is neutral is because it utilizes so called _Interface Definition Language_ as an universal translation tool, used to translate from one language to another. 
+
+The main ROS client libraries are geared toward a Linux system, primarily because of their dependence on large collections of open-source software dependencies. For these client libraries Ubuntu distribution of Linux is marked as the best, while other distros such as Fedora are also supported. Operating systems such as macOS and Windows are labeled as "experimental" and are currently under development.
