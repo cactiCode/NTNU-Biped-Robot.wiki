@@ -1,1 +1,3 @@
-s
+## Introduction
+
+**Robot operating system** simply known as **ROS** is an open source-codebase-meta-operative system which is widely used in industry today. It is a collection of different tools and libraries one can use in order to create complex robot movement and behaviour across wide variety of platforms. One of the main purposes of robot operating system is to allow us to simply communicate in between many different interfaces. ROS was built by a team of engineers in order to encourage software development for use on robots. As a result ROS is used in many applications that include complex robot behaviour which would not otherwise be possible to achieve.
