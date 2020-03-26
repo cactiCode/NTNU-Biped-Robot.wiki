@@ -12,4 +12,5 @@ IMU that group E2023 used on their bachelor thesis is LSM9DS1 Sparkfun IMU. It i
 
 * ## Pin description
 ![IMU_pin](https://user-images.githubusercontent.com/61237428/76764590-66c20200-6795-11ea-899d-b8d0ba085612.PNG)
+
 *Figure 5:  Pinout position and function*
