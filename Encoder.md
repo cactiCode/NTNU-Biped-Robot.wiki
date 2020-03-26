@@ -2,3 +2,5 @@ Encoder is a instrument which detects device movement and converts it into analo
 
 ![Encoder](https://user-images.githubusercontent.com/61237428/77634037-a2f12180-6f50-11ea-8345-1b43782f6ed4.jpg)
 
+*Figure 6:  2RMHF rotary encoder*
+
